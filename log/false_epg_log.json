@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T20:28:15.797597",
+  "generated_at": "2026-12-21T23:27:44.622696",
   "channels_count": 11,
   "programs_per_channel": 72,
   "total_programs": 792,
   "date_range": {
-    "yesterday": "2026-12-19",
-    "today": "2026-12-20",
-    "tomorrow": "2026-12-21"
+    "yesterday": "2026-12-20",
+    "today": "2026-12-21",
+    "tomorrow": "2026-12-22"
   },
   "channels": [
     {
